@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@vpm-pdf/webviewer - 演示选择</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body, html {
+            width: 100%; min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 60px;
+        }
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 16px;
+            font-weight: 700;
+        }
+        .header p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px 30px;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+        .card-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+        .card h2 {
+            font-size: 1.75rem;
+            margin-bottom: 12px;
+            color: #1a202c;
+        }
+        .card p {
+            color: #718096;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .card-tag {
+            display: inline-block;
+            background: #edf2f7;
+            color: #4a5568;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            margin-right: 8px;
+        }
+        .card-arrow {
+            position: absolute;
+            right: 30px;
+            bottom: 30px;
+            font-size: 2rem;
+            color: #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>@vpm-pdf/webviewer</h1>
+            <p>纯前端 PDF 查看和注释库 - 多框架演示</p>
+        </div>
+
+        <div class="cards">
+            <a href="/demos/vanilla/index.html" class="card">
+                <div class="card-icon">🌐</div>
+                <h2>原生 HTML/JS</h2>
+                <p>使用原生 JavaScript 初始化的完整 PDF 查看器演示，包含工具栏、侧边栏、注释等所有功能。</p>
+                <span class="card-tag">Vanilla JS</span>
+                <span class="card-tag">零依赖</span>
+                <span class="card-arrow">→</span>
+            </a>
+
+            <a href="/demos/vue/index.html" class="card">
+                <div class="card-icon">🟢</div>
+                <h2>Vue 3 演示</h2>
+                <p>使用 Vue 3 Composition API 封装的 PDF 查看器组件，展示如何在 Vue 项目中集成。</p>
+                <span class="card-tag">Vue 3</span>
+                <span class="card-tag">Composition API</span>
+                <span class="card-arrow">→</span>
+            </a>
+
+            <a href="/demos/react/index.html" class="card">
+                <div class="card-icon">⚛️</div>
+                <h2>React 18 演示</h2>
+                <p>使用 React 18 Hooks 封装的 PDF 查看器组件，展示如何在 React 项目中集成。</p>
+                <span class="card-tag">React 18</span>
+                <span class="card-tag">Hooks</span>
+                <span class="card-arrow">→</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
