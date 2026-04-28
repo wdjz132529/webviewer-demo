@@ -4,6 +4,8 @@
  * 展示如何使用 Vue 3 Composition API 封装 PDF 查看器组件
  */
 
+// 导入 WebViewerUI 样式
+import '@vpm-pdf/webviewer/dist/style.css';
 import { createApp, ref, onMounted, onBeforeUnmount, h } from 'vue';
 import { WebViewerUI } from '@vpm-pdf/webviewer';
 import type { WebViewerUIConfig } from '@vpm-pdf/webviewer';

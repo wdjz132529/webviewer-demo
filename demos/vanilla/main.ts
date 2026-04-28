@@ -4,6 +4,8 @@
  * 展示如何使用原生 JavaScript 初始化完整的 PDF 查看器
  */
 
+// 导入 WebViewerUI 样式
+import '@vpm-pdf/webviewer/dist/style.css';
 import { WebViewerUI } from '@vpm-pdf/webviewer';
 
 // ============================================

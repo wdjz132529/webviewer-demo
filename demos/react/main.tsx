@@ -4,6 +4,8 @@
  * 展示如何使用 React 18 Hooks 封装 PDF 查看器组件
  */
 
+// 导入 WebViewerUI 样式
+import '@vpm-pdf/webviewer/dist/style.css';
 import React, { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { WebViewerUI } from '@vpm-pdf/webviewer';

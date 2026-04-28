@@ -24,7 +24,6 @@ npm run dev
 - 工具栏（缩放、翻页、旋转）
 - 侧边栏（缩略图、书签、注释）
 - 注释功能（添加、编辑、回复）
-- 打印功能
 
 ## 在自己的项目中使用
 
@@ -112,13 +111,6 @@ function PDFViewer() {
 
 export default PDFViewer;
 ```
-
-## 相关链接
-
-- [npm 包](https://packages.aliyun.com/67035eafb3461cc0f3466641/npm/npm-registry/@vpm-pdf/webviewer)
-- [GitHub 仓库](https://github.com/vpm-pdf/webviewer)
-- [项目宪章](https://github.com/vpm-pdf/webviewer/blob/main/docs/constitution/constitution.md)
-
 ## License
 
 MIT
